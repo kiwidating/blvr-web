@@ -14,5 +14,13 @@ managed = ["aviorstudio/gdam-actions/*", "nicodes/komizo/*"]
 [workflows]
 merge = "ci"
 
+[workflows.ci]
+kind = "website-check-inline"
+
+[workflows.security]
+kind = "website-advisory"
+daily_at_utc = "05:29"
+task = "test:security"
+
 [workflows.documentation]
 history = "privacy-aware"
