@@ -1,4 +1,4 @@
-<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 8b59a1a61e567225038b3263c82ed45060efb935e59891167a5f9348eea3a03c -->
+<!-- Generated from private documentation source. Do not edit directly. Source SHA256: b6bcee52bd59cf4fc8f2cc2b68a1e1c2a26d923983d85e0f1c3dd39dc18d6cea -->
 
 # Blvr website
 
@@ -6,7 +6,7 @@ Static Astro splash page for [Blvr](https://info.blvr.app). Open the dating app 
 
 ## Assets
 
-The decorative portrait is a bundled [Unsplash](https://unsplash.com/) photo also used by the Blvr development app. It illustrates the product, not a real member profile. Fredoka and Nunito are self-hosted under their SIL Open Font Licenses, included in `public/fonts/`.
+The decorative portrait is a generated image of a fictional person. It does not show a Blvr member. Fredoka and Nunito are self-hosted under their SIL Open Font Licenses, included in `public/fonts/`.
 
 ## Development
 
